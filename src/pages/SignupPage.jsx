@@ -5,7 +5,7 @@ const SignupPage = () => {
   const navigate = useNavigate();
 
   return (
-    <div className="bg-[#1a1d23] font-display text-slate-100 min-h-screen selection:bg-primary selection:text-white pb-10">
+    <div className="bg-[#1a1d23] font-display text-slate-100 min-h-screen selection:bg-primary selection:text-white">
       <div className="fixed inset-0 pointer-events-none gritty-overlay"></div>
       <div className="relative flex flex-col min-h-screen w-full max-w-md mx-auto border-x border-primary/10 bg-[#1a1d23] shadow-2xl">
         <header className="flex items-center p-4 justify-between border-b border-primary/20 bg-[#1a1d23]/80 backdrop-blur-md sticky top-0 z-50">
