@@ -5,25 +5,22 @@ const VerifyOtpPage = () => {
     const navigate = useNavigate();
 
     return (
-        <div className="bg-[#1a1d23] font-display text-slate-100 min-h-screen">
-            <style dangerouslySetInnerHTML={{__html: `
+        <div className="bg-[#1a1d23] font-display text-slate-100 min-h-screen selection:bg-primary selection:text-white">
+            <style dangerouslySetInnerHTML={{
+                __html: `
                 .tactical-glow { text-shadow: 0 0 10px rgba(230, 55, 70, 0.5); }
                 .industrial-border { border-width: 3px; }
             `}} />
-            <div className="relative flex h-screen w-full flex-col overflow-x-hidden border-x border-primary/20 max-w-md mx-auto bg-[#1a1d23]">
+            <div className="fixed inset-0 pointer-events-none gritty-overlay"></div>
+            <div className="relative flex flex-col min-h-screen w-full max-w-md mx-auto border-x border-primary/10 bg-[#1a1d23] shadow-2xl">
                 {/* Top App Bar / Header */}
-                <div className="flex items-center p-6 justify-between border-b border-primary/30 bg-[#1a1d23]/80 backdrop-blur-sm sticky top-0 z-10">
-                    <div onClick={() => navigate(-1)} className="text-primary flex size-10 shrink-0 items-center justify-center cursor-pointer hover:bg-primary/10 rounded">
-                        <span className="material-symbols-outlined">arrow_back</span>
-                    </div>
-                    <div className="flex flex-col items-center">
-                        <span className="text-[10px] font-mono tracking-widest text-primary/60 uppercase">Encryption Active</span>
-                        <h2 className="text-primary font-mono text-sm font-bold tracking-widest">NODE_VERIFICATION</h2>
-                    </div>
-                    <div className="size-10 flex items-center justify-center">
-                        <span className="material-symbols-outlined text-primary/40">security</span>
-                    </div>
-                </div>
+                <header className="flex items-center p-4 justify-between border-b border-primary/20 bg-[#1a1d23]/80 backdrop-blur-md sticky top-0 z-50">
+                    <button onClick={() => navigate(-1)} className="flex items-center justify-center w-10 h-10 hover:bg-primary/10 rounded-full transition-colors">
+                        <span className="material-symbols-outlined text-primary">arrow_back</span>
+                    </button>
+                    <h2 className="text-slate-100 text-sm font-black uppercase tracking-[0.2em]">Node Verification</h2>
+                    <div className="w-10"></div>
+                </header>
 
                 <main className="flex-1 flex flex-col px-6 py-8">
                     {/* Title Section */}
