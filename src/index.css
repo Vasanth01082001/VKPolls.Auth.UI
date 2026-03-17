@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #e63746;
+  --color-background-light: #f8f6f6;
+  --color-background-dark: #110809;
+  --color-background-dark2: #1a1d23;
+  --color-background-dark3: #211112;
+
+  --font-family-display: "Inter", "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-family-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --radius-DEFAULT: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+}
+
+@layer utilities {
+  .stencil-text {
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+  }
+
+  .grain-overlay {
+    background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCtVKeHfIUyq4WZmUt2qjHDoHPHQSp4PD00IvqWV1mXP5wk3bH1KULIBmiJRbJCFjjJ-WhDqwaya_2eZkiBE1u1QCaFoPJ85jV3ZFclMCKmKkpPebf34hV3dh4vaCOVyH2WZF9Pts-A0cbopEcf6Na2uJrr5ed5BXYLyG4twk7pynprPa6iiEDTWNYIcpbrRGIqgxd6GAKK6tVqVnDEJLe7WHEG0VRVmQbt2DNEsbg_dQ4I9pHyOtiSc2hNiEyRwoqQwO1VNx9LOC0");
+    opacity: 0.15;
+    pointer-events: none;
+  }
+  
+  .gritty-overlay {
+    background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBmZ7rxlDzaMI1clMdWb6LapMMDqdKCLV2OELYs-g3zH1jylg1ssM_pdY3q6RVT1X3t7e9oTeFYKJcrQxVte-AcPYXGUOISkGK2ST1cJGdeAf2Aphe76AIleJunznRmKTbxRAZciBfmFBWxlXDTAhddZNDYfal6Jrd4djyvtpu2ZemmuOI2CBVw1-Bxwx48oIdoGDbArAZOhElRPtaCmDhqxeGyT3W2p8ym-3butJLs6314vs3d6MAdw0tpbcASPnvD1uBvjKEqGUY");
+    opacity: 0.1;
+  }
+  
+  .industrial-border {
+    border-left: 6px solid var(--color-primary);
+  }
+  
+  .industrial-border-thick {
+    border-width: 3px;
+  }
+
+  .tactical-border {
+    box-shadow: 0 0 0 1px rgba(230, 55, 70, 0.2);
+  }
+
+  .tactical-glow {
+    text-shadow: 0 0 10px rgba(230, 55, 70, 0.5);
+  }
+  
+  .industrial-underline {
+    border-bottom: 4px solid var(--color-primary);
+  }
+
+  .stencil-handle {
+    background-image: radial-gradient(circle, currentColor 2px, transparent 2.5px);
+    background-size: 6px 6px;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+body {
+  min-height: max(884px, 100vh);
+  background-color: #110809; /* Enforcing dark base */
+}
